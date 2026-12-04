@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+PyJWT
+python-dotenv
+pydantic[email]
+pwdlib[argon2]
+tzdata
